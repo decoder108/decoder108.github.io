@@ -1666,3 +1666,59 @@ footer {
 @media (max-width: 380px) {
   .type-title { font-size: 43px; }
 }
+
+/* ==================================================
+   ABOUT ME — Heading and Profile Photo
+   Author: Priyanka Singh
+
+   Purpose:
+   Position the profile photograph beside the heading
+   while maintaining a responsive layout.
+   ================================================== */
+
+.about-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.about-header h2 {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+}
+
+.about-profile-photo {
+  width: 120px;
+  height: 120px;
+  flex-shrink: 0;
+
+  object-fit: cover;
+  object-position: center;
+
+  border-radius: 50%;
+  border: 2px solid #b4efd0;
+
+  box-shadow: 0 0 24px rgba(180, 239, 208, 0.12);
+}
+
+/* Highlight important words */
+.about-header .accent {
+  color: #b4efd0;
+}
+
+/* Mobile and small tablet adjustments */
+@media (max-width: 768px) {
+  .about-header {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    gap: 1.25rem;
+  }
+
+  .about-profile-photo {
+    width: 100px;
+    height: 100px;
+  }
+}
